@@ -1,9 +1,9 @@
 import React from 'react'
+import Hero from '../components/common/Hero'
 
 const Home = () => {
   return (
-    <div><h1>hello</h1></div>
-
+    <Hero />
   )
 }
 
