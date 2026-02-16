@@ -16,7 +16,7 @@ const Hero = () => {
       {/* Black box section under the banner */}
       <div className="bg-black text-white text-center py-16">
         <p className="max-w-2xl mx-auto text-lg mb-6 px-4">
-          Dé studentenclub van Kortrijk waar vriendschap, plezier en traditie samenkomen.
+          ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
         <a
           href="#activiteiten"
